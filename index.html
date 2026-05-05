@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HCD Dashboard | Major Water Project Director</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <p class="eyebrow">Human-Centred Delivery</p>
+        <h1>Project Director Dashboard</h1>
+        <p class="sidebar-copy">
+          An integrated decision environment for a major water programme:
+          controls, HCD, stakeholder confidence, governance alignment and action ownership in one place.
+        </p>
+
+        <nav class="sidebar-nav" aria-label="Dashboard sections">
+          <a href="#portfolio">Portfolio Pulse</a>
+          <a href="#congruence">Congruence</a>
+          <a href="#interventions">Interventions</a>
+          <a href="#governance">Governance</a>
+          <a href="#stakeholders">Stakeholders</a>
+          <a href="#insights">Qualitative Insight</a>
+          <a href="#controls">Controls Consequence</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <section class="director-note">
+          <p class="eyebrow">Director Prompt</p>
+          <p id="directorPrompt">
+            Where is pressure building fastest, who feels it first, and which action most improves confidence to the next milestone?
+          </p>
+        </section>
+
+        <section class="principles-card">
+          <p class="eyebrow">Operating Logic</p>
+          <div class="principles-inline" id="principlesInline"></div>
+        </section>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="hero">
+        <div class="hero-main">
+          <p class="hero-label">Integrated programme review</p>
+          <div class="hero-heading-row">
+            <h2 id="heroTitle">Lights-on view of delivery reality</h2>
+            <span class="reporting-date" id="reportingDate"></span>
+          </div>
+          <p class="hero-copy" id="heroCopy">
+            This dashboard surfaces the weak signals, perception gaps and human factors that are likely to move schedule, cost, environmental compliance, service resilience and public confidence before they become visible in lagging controls.
+          </p>
+          <div class="hero-meta">
+            <div class="hero-meta-card">
+              <span class="hero-meta-label">Programme</span>
+              <strong id="programmeName"></strong>
+            </div>
+            <div class="hero-meta-card">
+              <span class="hero-meta-label">Review window</span>
+              <strong id="programmePhase"></strong>
+            </div>
+            <div class="hero-meta-card">
+              <span class="hero-meta-label">Next major milestone</span>
+              <strong id="nextMilestone"></strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="hero-actions">
+            <label class="control">
+              <span>Area / package</span>
+              <select id="areaFilter">
+                <option value="all">Whole programme</option>
+              </select>
+            </label>
+            <label class="control">
+              <span>Signal view</span>
+              <select id="viewFilter">
+                <option value="all">All signals</option>
+                <option value="critical">Critical only</option>
+                <option value="watch">Watchlist</option>
+                <option value="stable">Stable only</option>
+              </select>
+            </label>
+            <label class="control">
+              <span>Governance focus</span>
+              <select id="governanceFilter">
+                <option value="all">All levels</option>
+                <option value="project">Delivery team / project</option>
+                <option value="board">Programme board / leadership</option>
+                <option value="sponsor">Sponsor / client / steering</option>
+              </select>
+            </label>
+            <label class="control">
+              <span>Signal type</span>
+              <select id="signalTypeFilter">
+                <option value="all">All signal types</option>
+                <option value="controls">Controls</option>
+                <option value="hcd">HCD</option>
+                <option value="stakeholder">Stakeholder / community</option>
+              </select>
+            </label>
+          </div>
+          <div class="hero-readout" id="heroReadout"></div>
+        </div>
+      </header>
+
+      <section class="principles-strip panel" aria-label="HCD principles">
+        <div class="panel-header slim">
+          <div>
+            <p class="panel-label">HCD Discipline</p>
+            <h3>Little and often, visible enough to trigger action</h3>
+          </div>
+        </div>
+        <div class="principles-strip-list" id="principlesStrip"></div>
+      </section>
+
+      <section class="grid metrics-grid" id="portfolio" aria-label="Top project director metrics">
+        <div id="kpiGrid" class="metrics-grid-inner"></div>
+      </section>
+
+      <section class="grid two-column top-heavy">
+        <article class="panel" id="congruence">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Controls vs HCD Congruence</p>
+              <h3>Where controls and human reality agree, diverge, or mislead</h3>
+            </div>
+            <span class="badge">Scan for false comfort</span>
+          </div>
+          <div class="congruence-table">
+            <div class="congruence-head" aria-hidden="true">
+              <span>Area</span>
+              <span>Controls</span>
+              <span>HCD</span>
+              <span>Congruence</span>
+              <span>Meaning</span>
+              <span>Recommended director action</span>
+            </div>
+            <div id="congruenceRows"></div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Variation / Spread / Alignment</p>
+              <h3>Average alone is not enough</h3>
+            </div>
+            <span class="badge muted">Look for fragmented reality</span>
+          </div>
+          <div class="variance-list" id="variationList"></div>
+        </article>
+      </section>
+
+      <section class="grid two-column" id="interventions">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Priority Interventions</p>
+              <h3>Signal to action to expected shift</h3>
+            </div>
+            <span class="badge">Director focus</span>
+          </div>
+          <div id="interventionList" class="stack-list"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Project Sat Nav</p>
+              <h3>Leading indicators across the last 8 periods</h3>
+            </div>
+            <span class="badge muted">Leading, not lagging</span>
+          </div>
+          <div class="trend-shell">
+            <svg id="trendSvg" viewBox="0 0 760 280" role="img" aria-label="Leading indicators trend chart"></svg>
+            <div class="trend-axis" id="trendAxis"></div>
+          </div>
+          <div class="trend-legend" id="trendLegend"></div>
+        </article>
+      </section>
+
+      <section class="grid two-column" id="governance">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Cross-Level Governance Comparison</p>
+              <h3>Perception gaps across delivery, board and sponsor levels</h3>
+            </div>
+            <span class="badge">Alignment check</span>
+          </div>
+          <p class="panel-foot" id="governanceSummary"></p>
+          <div class="governance-grid" id="governanceGrid"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Weak Signals / Stones to Turn Over</p>
+              <h3>Issues to probe before they become major events</h3>
+            </div>
+            <span class="badge muted">Early warning</span>
+          </div>
+          <div id="weakSignalList" class="stack-list compact"></div>
+        </article>
+      </section>
+
+      <section class="grid two-column" id="stakeholders">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Stakeholder and Community Confidence</p>
+              <h3>Trust, predictability and licence to operate</h3>
+            </div>
+          </div>
+          <div id="stakeholderList" class="signal-list"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Workforce / Team HCD Barometer</p>
+              <h3>Leading indicators that precede delivery pain</h3>
+            </div>
+            <span class="badge">Pre-condition to performance</span>
+          </div>
+          <div id="workforceGrid" class="barometer-grid"></div>
+        </article>
+      </section>
+
+      <section class="grid two-column" id="insights">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Qualitative Insight</p>
+              <h3>What people are saying this period</h3>
+            </div>
+            <span class="badge muted">Sense-making</span>
+          </div>
+          <p class="panel-foot" id="insightSummary"></p>
+          <div class="insight-block">
+            <p class="micro-label">Most repeated concerns</p>
+            <div class="chip-cloud" id="concernChips"></div>
+          </div>
+          <div class="insight-block">
+            <p class="micro-label">Most repeated suggestions</p>
+            <div class="chip-cloud" id="suggestionChips"></div>
+          </div>
+          <div class="quote-grid" id="quoteList"></div>
+        </article>
+
+        <article class="panel" id="controls">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Controls Translated into Human Consequence</p>
+              <h3>What the hard metric means on the ground</h3>
+            </div>
+          </div>
+          <div id="controlsList" class="controls-list"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
