@@ -1,21 +1,22 @@
 const dashboardData = {
-  reportingDate: "07 April 2026",
-  programmeName: "South Valley Water Resilience Programme",
-  programmePhase: "Period 08 integrated director review",
-  nextMilestone: "Process integration and first-water readiness review | 24 April 2026",
+  reportingDate: "April 2026",
+  programmeName: "Strategic Misrepresentation Assurance",
+  programmePhase: "APM Governance Interest Network synthesis",
+  nextMilestone: "Bias challenge and decision-quality review",
   directorPrompt:
-    "Where are controls giving false comfort, where are perceptions diverging across levels, and which intervention most improves confidence to first-water readiness and regulatory acceptance?",
+    "Where is the story cleaner than the evidence, who feels unable to challenge it, and what will restore truth into governance before commitment?",
   principles: [
     "Anonymous",
     "Transparent",
     "Little and often",
     "Inclusive",
     "Non-intrusive",
-    "Action-oriented"
+    "Action-oriented",
+    "Evidence-based"
   ],
   packages: [
     {
-      area: "Treatment works",
+      area: "Business case and approvals",
       status: "critical",
       governance: ["project", "board", "sponsor"],
       signalTypes: ["controls", "hcd", "stakeholder"],
@@ -23,41 +24,20 @@ const dashboardData = {
       hcdStatus: "red",
       congruence: "hidden-risk",
       meaning:
-        "Schedule and cost are still within tolerance, but construction predictability, local trust and operational confidence have softened materially.",
+        "The approval story is coherent, but reference evidence, contrary assumptions and challenge records are thinner than the confidence language implies.",
       directorAction:
-        "Treat as hidden risk. Tie upcoming high-impact shutdown and tie-in approvals to local mitigation proof and sharper operational readiness.",
+        "Pause the advocacy rhythm and run an assumptions hearing with named evidence owners, independent challenge and a visible record of unresolved uncertainty.",
       metrics: {
-        hcdIndex: { current: 59, previous: 64 },
-        psp: { current: 65, previous: 69 },
-        visionClarity: { current: 68, previous: 71 },
-        decisionLatency: { current: 12, previous: 10 },
-        incongruenceIndex: { current: 28, previous: 21 },
-        milestoneConfidence: { current: 67, previous: 71 }
+        evidenceIntegrity: { current: 58, previous: 64 },
+        challengeSafety: { current: 52, previous: 57 },
+        referenceClassFit: { current: 46, previous: 49 },
+        decisionHygiene: { current: 54, previous: 58 },
+        misrepresentationRisk: { current: 76, previous: 68 },
+        actionReadiness: { current: 61, previous: 65 }
       }
     },
     {
-      area: "Transfer tunnels",
-      status: "watch",
-      governance: ["project", "board"],
-      signalTypes: ["controls", "hcd"],
-      controlsStatus: "red",
-      hcdStatus: "amber",
-      congruence: "recovery-potential",
-      meaning:
-        "Controls remain under pressure, but workforce stability and local leadership trust are recovering after supervisory reinforcement in shaft and tunnel operations.",
-      directorAction:
-        "Sustain the current intervention long enough for the improvement to hold, then convert the lesson into standard shaft and shift-cover practice.",
-      metrics: {
-        hcdIndex: { current: 72, previous: 66 },
-        psp: { current: 70, previous: 64 },
-        visionClarity: { current: 72, previous: 70 },
-        decisionLatency: { current: 9, previous: 12 },
-        incongruenceIndex: { current: 16, previous: 22 },
-        milestoneConfidence: { current: 75, previous: 69 }
-      }
-    },
-    {
-      area: "Process systems",
+      area: "Forecasting and benefits",
       status: "critical",
       governance: ["project", "board", "sponsor"],
       signalTypes: ["controls", "hcd"],
@@ -65,235 +45,256 @@ const dashboardData = {
       hcdStatus: "red",
       congruence: "urgent-intervention",
       meaning:
-        "Decision latency across civils, MEICA and process interfaces is now the principal drag on performance, confidence and rework avoidance.",
+        "Cost, duration and benefits forecasts are being defended through best-case logic while downside ranges and historical comparators remain underused.",
       directorAction:
-        "Collapse governance layers for recurring civils-MEICA-process decisions and enforce 48-hour closeout for unresolved design-accountability calls.",
+        "Rebuild the forecast around reference class ranges, explicit optimism bias adjustment and a separate team to test benefit assumptions.",
       metrics: {
-        hcdIndex: { current: 61, previous: 65 },
-        psp: { current: 58, previous: 62 },
-        visionClarity: { current: 66, previous: 68 },
-        decisionLatency: { current: 18, previous: 15 },
-        incongruenceIndex: { current: 30, previous: 26 },
-        milestoneConfidence: { current: 61, previous: 64 }
+        evidenceIntegrity: { current: 55, previous: 59 },
+        challengeSafety: { current: 50, previous: 52 },
+        referenceClassFit: { current: 41, previous: 44 },
+        decisionHygiene: { current: 49, previous: 53 },
+        misrepresentationRisk: { current: 82, previous: 75 },
+        actionReadiness: { current: 57, previous: 60 }
       }
     },
     {
-      area: "Network integration",
+      area: "Governance culture",
       status: "critical",
       governance: ["project", "board", "sponsor"],
+      signalTypes: ["hcd", "stakeholder"],
+      controlsStatus: "amber",
+      hcdStatus: "red",
+      congruence: "hidden-risk",
+      meaning:
+        "People describe open governance in principle, but dissent is becoming quieter when senior expectations are already visible.",
+      directorAction:
+        "Protect challenge by collecting independent views before group discussion and publishing the questions that changed the decision.",
+      metrics: {
+        evidenceIntegrity: { current: 62, previous: 63 },
+        challengeSafety: { current: 48, previous: 55 },
+        referenceClassFit: { current: 54, previous: 55 },
+        decisionHygiene: { current: 51, previous: 56 },
+        misrepresentationRisk: { current: 79, previous: 69 },
+        actionReadiness: { current: 60, previous: 66 }
+      }
+    },
+    {
+      area: "Delivery reporting and PMO",
+      status: "watch",
+      governance: ["project", "board"],
       signalTypes: ["controls", "hcd"],
       controlsStatus: "green",
       hcdStatus: "amber",
       congruence: "hidden-risk",
       meaning:
-        "The plan still appears credible on paper, but handoff uncertainty between treatment assets, trunk mains and live network operations is weakening delivery belief at working level.",
+        "RAG status is tidy, but late issue escalation, premature risk downgrades and re-baselining language suggest reporting pressure is shaping the facts.",
       directorAction:
-        "Move from meeting-heavy coordination to named integration accountabilities with visible issue aging and sponsor-backed escalation routes.",
+        "Connect status reports to forecast accuracy trends, risk ageing and anonymous confidence checks so the PMO can expose drift without blame.",
       metrics: {
-        hcdIndex: { current: 64, previous: 68 },
-        psp: { current: 61, previous: 65 },
-        visionClarity: { current: 65, previous: 68 },
-        decisionLatency: { current: 17, previous: 14 },
-        incongruenceIndex: { current: 26, previous: 21 },
-        milestoneConfidence: { current: 63, previous: 67 }
+        evidenceIntegrity: { current: 66, previous: 67 },
+        challengeSafety: { current: 59, previous: 61 },
+        referenceClassFit: { current: 58, previous: 56 },
+        decisionHygiene: { current: 60, previous: 59 },
+        misrepresentationRisk: { current: 66, previous: 63 },
+        actionReadiness: { current: 68, previous: 66 }
       }
     },
     {
-      area: "Consents & environment",
+      area: "Commercial and supply chain",
       status: "watch",
       governance: ["project", "board", "sponsor"],
-      signalTypes: ["controls", "hcd", "stakeholder"],
+      signalTypes: ["controls", "stakeholder", "hcd"],
       controlsStatus: "amber",
       hcdStatus: "amber",
       congruence: "mixed-picture",
       meaning:
-        "The pressure is visible in both hard controls and local confidence, but there is still room to recover through earlier regulator and authority engagement.",
+        "Commercial positioning and relationship protection are making some commitments sound firmer than delivery partners privately believe.",
       directorAction:
-        "Front-load regulator and authority conversations and keep local stakeholders sighted on the consequences of late clarification.",
+        "Use supplier confidence data, payment certainty checks and independent schedule evidence before accepting highly polished partner commitments.",
       metrics: {
-        hcdIndex: { current: 68, previous: 69 },
-        psp: { current: 71, previous: 72 },
-        visionClarity: { current: 75, previous: 77 },
-        decisionLatency: { current: 10, previous: 9 },
-        incongruenceIndex: { current: 15, previous: 13 },
-        milestoneConfidence: { current: 72, previous: 74 }
+        evidenceIntegrity: { current: 64, previous: 61 },
+        challengeSafety: { current: 60, previous: 58 },
+        referenceClassFit: { current: 57, previous: 54 },
+        decisionHygiene: { current: 63, previous: 61 },
+        misrepresentationRisk: { current: 61, previous: 64 },
+        actionReadiness: { current: 69, previous: 65 }
       }
     },
     {
-      area: "Community interface",
+      area: "Stakeholder narrative",
       status: "critical",
-      governance: ["project", "board"],
-      signalTypes: ["hcd", "stakeholder", "controls"],
+      governance: ["board", "sponsor"],
+      signalTypes: ["stakeholder", "hcd", "controls"],
       controlsStatus: "green",
       hcdStatus: "red",
       congruence: "hidden-risk",
       meaning:
-        "Formal complaints remain comparatively low, but traffic disruption, noise, odour concern and land-access unpredictability are already eroding local licence to operate.",
+        "Public and sponsor-facing language is ahead of the evidence base, creating a risk that advocacy becomes a constraint on honest delivery choices.",
       directorAction:
-        "Probe before formal escalation catches up. Increase local briefing cadence, visible mitigation ownership and plain-language route guidance for traffic, access and reinstatement.",
+        "Separate advocacy from assurance: show confidence ranges, unresolved assumptions and stakeholder impacts in plain language before external commitments harden.",
       metrics: {
-        hcdIndex: { current: 55, previous: 58 },
-        psp: { current: 63, previous: 65 },
-        visionClarity: { current: 63, previous: 65 },
-        decisionLatency: { current: 11, previous: 9 },
-        incongruenceIndex: { current: 31, previous: 26 },
-        milestoneConfidence: { current: 65, previous: 67 }
+        evidenceIntegrity: { current: 56, previous: 63 },
+        challengeSafety: { current: 53, previous: 58 },
+        referenceClassFit: { current: 50, previous: 52 },
+        decisionHygiene: { current: 55, previous: 57 },
+        misrepresentationRisk: { current: 78, previous: 67 },
+        actionReadiness: { current: 59, previous: 64 }
       }
     },
     {
-      area: "Supply chain / delivery partners",
-      status: "watch",
-      governance: ["project", "board", "sponsor"],
-      signalTypes: ["controls", "hcd", "stakeholder"],
+      area: "AI and data assurance",
+      status: "stable",
+      governance: ["project", "board"],
+      signalTypes: ["controls", "hcd"],
       controlsStatus: "amber",
-      hcdStatus: "amber",
-      congruence: "mixed-picture",
+      hcdStatus: "green",
+      congruence: "recovery-potential",
       meaning:
-        "Commercial pressure is beginning to show up in supplier confidence, but targeted payment certainty and clearer access sequencing could prevent wider drag.",
+        "AI and analytics are starting to strengthen challenge, but model outputs still need human scrutiny, provenance and decision logs.",
       directorAction:
-        "Stabilise payment predictability for critical suppliers and give the supply chain a clearer rolling view of commissioning, shutdown and access windows.",
+        "Keep AI as a thought partner and anomaly detector, with human ownership of assumptions, prompts, evidence limits and final judgement.",
       metrics: {
-        hcdIndex: { current: 65, previous: 63 },
-        psp: { current: 67, previous: 65 },
-        visionClarity: { current: 70, previous: 68 },
-        decisionLatency: { current: 13, previous: 13 },
-        incongruenceIndex: { current: 18, previous: 19 },
-        milestoneConfidence: { current: 68, previous: 67 }
+        evidenceIntegrity: { current: 72, previous: 66 },
+        challengeSafety: { current: 70, previous: 65 },
+        referenceClassFit: { current: 69, previous: 61 },
+        decisionHygiene: { current: 71, previous: 64 },
+        misrepresentationRisk: { current: 48, previous: 57 },
+        actionReadiness: { current: 76, previous: 70 }
       }
     }
   ],
   variation: [
     {
-      measure: "Vision clarity",
-      average: 68,
-      spread: 20,
-      interpretation: "Mixed",
-      note:
-        "Board narrative is clearer than package-level understanding of how the route to first water and operational handover really works in practice.",
-      status: "watch",
-      signalTypes: ["hcd"],
-      governance: ["project", "board", "sponsor"]
-    },
-    {
-      measure: "Project Success Probability",
-      average: 64,
-      spread: 26,
-      interpretation: "Fragmented",
-      note:
-        "Confidence is materially lower in Process Systems and Community Interface than at board level, which makes the programme average misleading.",
-      status: "critical",
-      signalTypes: ["hcd", "controls"],
-      governance: ["project", "board", "sponsor"]
-    },
-    {
-      measure: "Psychological safety",
-      average: 71,
-      spread: 18,
-      interpretation: "Mixed",
-      note:
-        "Some teams still speak up well, but repeat unresolved issues are beginning to cool openness where decisions feel remote.",
-      status: "watch",
-      signalTypes: ["hcd"],
-      governance: ["project"]
-    },
-    {
-      measure: "Collaboration effectiveness",
+      measure: "Confidence in the approved case",
       average: 66,
+      spread: 31,
+      interpretation: "Polarised",
+      note:
+        "Senior confidence is materially higher than delivery and assurance confidence, which is a classic place for over-advocacy to hide.",
+      status: "critical",
+      signalTypes: ["hcd", "stakeholder"],
+      governance: ["project", "board", "sponsor"]
+    },
+    {
+      measure: "Evidence quality behind key assumptions",
+      average: 59,
       spread: 24,
       interpretation: "Fragmented",
       note:
-        "Interface-heavy packages experience collaboration very differently from the programme centre's view of delivery and commissioning maturity.",
+        "Some assumptions have named evidence and history; others rest on expert confidence and selective comparators.",
       status: "critical",
-      signalTypes: ["hcd"],
+      signalTypes: ["controls"],
       governance: ["project", "board"]
     },
     {
-      measure: "Working practice sustainability",
-      average: 63,
-      spread: 17,
+      measure: "Psychological safety to challenge",
+      average: 56,
+      spread: 28,
+      interpretation: "Uneven",
+      note:
+        "People can challenge technical details more safely than the strategic story, especially once sponsor preference is known.",
+      status: "critical",
+      signalTypes: ["hcd"],
+      governance: ["project", "board", "sponsor"]
+    },
+    {
+      measure: "Reference class discipline",
+      average: 54,
+      spread: 22,
       interpretation: "Mixed",
       note:
-        "Shift and approval patterns are manageable overall, but fatigue spikes continue to follow late shutdown, access and change decisions.",
+        "Outside-view evidence is used in pockets, but not yet consistently enough to counter uniqueness bias or best-case planning.",
       status: "watch",
-      signalTypes: ["hcd"],
+      signalTypes: ["controls"],
       governance: ["project", "board"]
     },
     {
-      measure: "Stakeholder trust",
-      average: 65,
-      spread: 29,
-      interpretation: "Polarised",
+      measure: "Forecast accountability",
+      average: 62,
+      spread: 19,
+      interpretation: "Mixed",
       note:
-        "Client confidence remains stronger than community confidence, creating a very uneven licence-to-operate picture around construction traffic, odour and reinstatement.",
-      status: "critical",
-      signalTypes: ["hcd", "stakeholder"],
+        "Track records are discussed informally but are not yet visible enough to change forecasting behaviour.",
+      status: "watch",
+      signalTypes: ["controls", "hcd"],
       governance: ["board", "sponsor"]
+    },
+    {
+      measure: "Decision hygiene consistency",
+      average: 58,
+      spread: 26,
+      interpretation: "Fragmented",
+      note:
+        "Some decisions use independent pre-reads and criteria; others still anchor around the most senior voice in the room.",
+      status: "critical",
+      signalTypes: ["hcd", "controls"],
+      governance: ["project", "board", "sponsor"]
     }
   ],
   governance: {
     summary: {
       all:
-        "The strongest divergence remains between delivery-level realism and board-level optimism, especially around PSP, strategy confidence and openness in escalation.",
+        "The greatest gap is between delivery-level nervousness and board-level confidence. The issue is not bad intent; it is that advocacy, incentives and weak challenge are beginning to shape what counts as evidence.",
       project:
-        "Delivery teams see more risk, more decision friction and less confidence in strategy than higher governance levels currently recognise.",
+        "Delivery teams see more uncertainty, weaker assumption evidence and less safety to challenge than the formal narrative currently records.",
       board:
-        "Board perception remains materially more optimistic than project reality in the areas most exposed to process integration churn and community unpredictability.",
+        "The board view is more confident than the evidence trail supports, particularly around benefits, forecast ranges and stakeholder readiness.",
       sponsor:
-        "Sponsor confidence is still firmer than delivery sentiment, but it is now closer to project reality than the board view in several measures."
+        "Sponsor confidence remains high. The next governance task is to make confidence conditional on transparent assumptions, not polished assurance language."
     },
     measures: [
       {
-        measure: "Project Success Probability",
-        project: 61,
-        board: 79,
+        measure: "Confidence in approval narrative",
+        project: 55,
+        board: 82,
+        sponsor: 86,
+        status: "critical",
+        interpretation:
+          "Confidence climbs with distance from delivery reality, increasing the risk that a crafted narrative becomes self-reinforcing.",
+        signalTypes: ["hcd", "stakeholder"],
+        governance: ["project", "board", "sponsor"]
+      },
+      {
+        measure: "Evidence confidence",
+        project: 58,
+        board: 72,
+        sponsor: 77,
+        status: "watch",
+        interpretation:
+          "Evidence is trusted more strongly at senior levels than by the teams closest to unresolved assumptions.",
+        signalTypes: ["controls"],
+        governance: ["project", "board", "sponsor"]
+      },
+      {
+        measure: "Comfort challenging sponsor preference",
+        project: 47,
+        board: 61,
         sponsor: 74,
         status: "critical",
         interpretation:
-          "Board optimism is materially ahead of delivery reality, which risks underpowered intervention.",
+          "The people most likely to see the practical flaw feel least able to test the preferred answer openly.",
+        signalTypes: ["hcd"],
+        governance: ["project", "board", "sponsor"]
+      },
+      {
+        measure: "Perceived optimism bias exposure",
+        project: 80,
+        board: 63,
+        sponsor: 56,
+        status: "critical",
+        interpretation:
+          "Delivery teams perceive stronger optimism bias than senior governance currently acknowledges.",
         signalTypes: ["hcd", "controls"],
         governance: ["project", "board", "sponsor"]
       },
       {
-        measure: "Vision clarity",
-        project: 67,
-        board: 83,
-        sponsor: 78,
-        status: "critical",
-        interpretation:
-          "Senior levels believe the strategy is clearer than the delivery teams experience it in day-to-day sequencing, shutdown planning and commissioning logic.",
-        signalTypes: ["hcd"],
-        governance: ["project", "board", "sponsor"]
-      },
-      {
-        measure: "Confidence in strategy",
-        project: 64,
-        board: 81,
-        sponsor: 75,
-        status: "critical",
-        interpretation:
-          "The strategy remains credible at senior level, but belief in its practical executability is softer at project level.",
-        signalTypes: ["hcd"],
-        governance: ["project", "board", "sponsor"]
-      },
-      {
-        measure: "Openness in escalation",
-        project: 58,
-        board: 73,
-        sponsor: 69,
+        measure: "Decision criteria clarity",
+        project: 62,
+        board: 75,
+        sponsor: 79,
         status: "watch",
         interpretation:
-          "People still escalate, but some are beginning to self-censor when previous issues stayed unresolved too long.",
-        signalTypes: ["hcd"],
-        governance: ["project", "board", "sponsor"]
-      },
-      {
-        measure: "Perceived risk level",
-        project: 78,
-        board: 55,
-        sponsor: 63,
-        status: "critical",
-        interpretation:
-          "Delivery teams are seeing more live risk than governance conversations currently reflect.",
+          "Criteria exist, but teams are less convinced they are applied consistently when approval pressure rises.",
         signalTypes: ["controls", "hcd"],
         governance: ["project", "board", "sponsor"]
       }
@@ -301,545 +302,545 @@ const dashboardData = {
   },
   interventions: [
     {
-      title: "Reframe treatment-works shutdown readiness around local predictability",
-      area: "Treatment works",
+      title: "Run an assumptions hearing before the next approval gate",
+      area: "Business case and approvals",
       status: "critical",
-      progress: "Director reset in motion",
+      progress: "Schedule requested",
       trigger:
-        "Controls remain green while local predictability, haul-route confidence and local authority trust have all drifted down.",
+        "The approved story is clearer than the evidence trail for uncertainty, comparators and dissenting views.",
       interpretation:
-        "This is classic false comfort. The plan still looks acceptable, but confidence is weakening before formal escalation catches up.",
+        "This is a hidden-risk pattern: the case may be defensible, but the governance system cannot yet see where it is fragile.",
       action:
-        "Require a local assurance pack, named mitigation owner and operational readiness check before approving the next high-impact shutdown or tie-in window.",
+        "Bring assumption owners, assurance, delivery and sponsor representatives into a structured review of evidence, unknowns and confidence ranges.",
       expectedEffect:
-        "Reduce incongruence, lift community trust and improve confidence to the next treatment-works milestone.",
-      owner: "Treatment Works Director",
-      due: "11 Apr",
+        "Improve evidence integrity, lower misrepresentation risk and create a record that makes later re-baselining harder to normalise.",
+      owner: "SRO and PMO Assurance Lead",
+      due: "24 Apr",
       linkedMeasures: [
-        "HCD Health Index",
-        "Incongruence Index",
-        "Confidence to Next Major Milestone"
+        "Evidence Integrity",
+        "Misrepresentation Risk",
+        "Reference Class Fit"
       ],
-      governance: ["project", "board"],
+      governance: ["board", "sponsor"],
       signalTypes: ["controls", "hcd", "stakeholder"]
     },
     {
-      title: "Collapse interface decision aging in Process Systems and Network Integration",
-      area: "Process systems",
+      title: "Separate forecasting from approval advocacy",
+      area: "Forecasting and benefits",
       status: "critical",
-      progress: "Decision protocol awaiting approval",
+      progress: "Independent review brief drafted",
       trigger:
-        "Interface decisions older than 14 days are rising and design-accountability calls are cycling through too many layers.",
+        "Forecasts are leaning on best-case narratives while downside ranges and historic comparators are not yet driving the conversation.",
       interpretation:
-        "Decision latency is now the main drag on performance and is feeding rework, fatigue and falling PSP.",
+        "The people who benefit from approval should not be the only people producing the numbers that justify approval.",
       action:
-        "Create one named decision owner per interface, move recurring issues onto a 48-hour escalation track and visibly age unresolved items.",
+        "Create an independent forecast cell to test cost, duration and benefits against reference classes and named evidence sources.",
       expectedEffect:
-        "Shorten decision latency, improve PSP and reduce avoidable rework across Process Systems and Network Integration.",
-      owner: "Integration Director",
-      due: "09 Apr",
+        "Reduce optimism bias, make forecast accountability visible and give decision-makers a clearer outside view.",
+      owner: "Commercial Director",
+      due: "01 May",
       linkedMeasures: [
-        "Decision Latency",
-        "Project Success Probability",
-        "Collaboration effectiveness"
+        "Reference Class Fit",
+        "Forecast Accountability",
+        "Decision Hygiene"
       ],
       governance: ["project", "board", "sponsor"],
-      signalTypes: ["controls", "hcd"]
+      signalTypes: ["controls"]
     },
     {
-      title: "Hold the transfer-tunnel stabilisation intervention long enough to stick",
-      area: "Transfer tunnels",
-      status: "watch",
-      progress: "Early improvement visible",
+      title: "Introduce independent views before group discussion",
+      area: "Governance culture",
+      status: "critical",
+      progress: "Trial agreed for next board pack",
       trigger:
-        "Supervisor continuity, shift trust and psychological safety are improving after targeted roster and deputy cover changes.",
+        "Fast consensus appears in rooms where the preferred direction is already known.",
       interpretation:
-        "This package is showing recovery potential, but stopping early would likely reverse the gain before it embeds.",
+        "Herding and anchoring can make a group sound aligned before it has actually tested the decision.",
       action:
-        "Maintain the reinforced leadership pattern for a further two cycles and capture the practice for other shaft and confined-access work fronts.",
+        "Collect anonymous pre-reads, risk ratings and challenge questions before the meeting, then compare them with the final decision record.",
       expectedEffect:
-        "Sustain workforce stability, reduce near-miss risk and improve milestone confidence without masking remaining controls pressure.",
-      owner: "Transfer Tunnels Director",
-      due: "15 Apr",
+        "Increase challenge safety, expose suppressed dissent and improve the quality of decision records.",
+      owner: "Governance Manager",
+      due: "26 Apr",
       linkedMeasures: [
-        "Workforce stability",
-        "Psychological safety",
-        "Confidence to Next Major Milestone"
+        "Challenge Safety",
+        "Decision Hygiene",
+        "Psychological Safety to Challenge"
       ],
       governance: ["project", "board"],
       signalTypes: ["hcd"]
     },
     {
-      title: "Act on community friction before complaint volume rises",
-      area: "Community interface",
-      status: "critical",
-      progress: "Comms redesign not yet mobilised",
+      title: "Connect PMO status to forecast accuracy over time",
+      area: "Delivery reporting and PMO",
+      status: "watch",
+      progress: "Data model in build",
       trigger:
-        "Perceived disruption, odour concern, road occupation and land-access frustration are all rising while formal escalation remains comparatively low.",
+        "Re-baselining and risk downgrades are visible, but root-cause learning and forecast track records are not yet easy to inspect.",
       interpretation:
-        "The programme is still early enough to act before this becomes a public confidence event, but the warning signs are already visible.",
+        "Status reporting becomes safer when the PMO can show patterns without making one person carry the blame.",
       action:
-        "Move to weekly area briefings, plain-language maps, QR reporting and a one-owner response route for access, traffic and reinstatement issues.",
+        "Track original forecast, current forecast, actuals, reason codes and confidence sentiment at every key gate.",
       expectedEffect:
-        "Stabilise local trust, reduce friction and prevent a sharp late rise in councillor, landowner or resident escalation.",
-      owner: "External Affairs Director",
-      due: "12 Apr",
+        "Make repeated optimism visible, support reference class forecasting and reduce late-stage surprises.",
+      owner: "PMO Director",
+      due: "03 May",
       linkedMeasures: [
-        "Stakeholder trust",
-        "Community friction",
-        "HCD Health Index"
+        "Evidence Integrity",
+        "Forecast Accountability",
+        "Action Readiness"
       ],
       governance: ["project", "board"],
-      signalTypes: ["stakeholder", "hcd"]
+      signalTypes: ["controls", "hcd"]
     },
     {
-      title: "Stabilise payment certainty for critical suppliers",
-      area: "Supply chain / delivery partners",
-      status: "watch",
-      progress: "Supplier list agreed",
+      title: "Use AI as a challenge partner with human ownership",
+      area: "AI and data assurance",
+      status: "stable",
+      progress: "Prompt protocol active",
       trigger:
-        "Smaller suppliers are signalling lower payment confidence and less belief that late changes will be handled fairly.",
+        "AI tools are helping identify assumptions and options, but outputs need traceability and human judgement.",
       interpretation:
-        "This is a slow-burn risk. If left alone it will show up later as reduced responsiveness, defensive behaviour and productivity loss.",
+        "Automation can either expose bias or amplify it. The difference is provenance, challenge and accountable use.",
       action:
-        "Introduce a protected fast-pay route for critical suppliers and provide a clearer 8-week look-ahead for shutdown, commissioning and access windows.",
+        "Use AI to generate challenge questions, noise checks and alternative scenarios, then log prompts, evidence limits and human decisions.",
       expectedEffect:
-        "Lift supply chain confidence, protect delivery responsiveness and reduce avoidable commercial friction.",
-      owner: "Commercial Director",
-      due: "18 Apr",
+        "Improve decision hygiene without outsourcing accountability for judgement.",
+      owner: "Digital Assurance Lead",
+      due: "Rolling",
       linkedMeasures: [
-        "Supply chain confidence",
-        "Project Success Probability",
-        "Schedule variance"
+        "Decision Hygiene",
+        "Evidence Integrity",
+        "Action Readiness"
       ],
-      governance: ["board", "sponsor"],
-      signalTypes: ["controls", "hcd", "stakeholder"]
+      governance: ["project", "board"],
+      signalTypes: ["controls", "hcd"]
     }
   ],
   weakSignals: [
     {
-      title: "Trust softening around treatment-works access and lorry routing before formal objection levels rise",
-      area: "Treatment works",
+      title: "A proposal is becoming easier to sell than to evidence",
+      area: "Business case and approvals",
       status: "critical",
       signal:
-        "Community predictability scores are down, but complaint volumes have not yet fully caught up.",
+        "Language is becoming more confident while the unresolved-assumption log is not shrinking.",
       why:
-        "This is the point at which the programme can still act before it becomes a visible public confidence problem.",
+        "Strategic misrepresentation often begins when advocacy becomes the default mode and uncertainty is made socially inconvenient.",
       nextProbe:
-        "Check whether haul-route and shutdown communications are landing early enough and whether mitigation ownership is clear locally.",
-      governance: ["project", "board"],
-      signalTypes: ["stakeholder", "hcd"]
-    },
-    {
-      title: "Decision churn at the civils-MEICA-process interface",
-      area: "Process systems",
-      status: "critical",
-      signal:
-        "Issues are being discussed repeatedly, but accountability is not closing at the same pace.",
-      why:
-        "Repeated churn erodes belief in the strategy and transfers uncertainty into the field.",
-      nextProbe:
-        "Turn over the oldest unresolved interface decisions and check whether governance is solving the right problem or just replaying it.",
-      governance: ["project", "board", "sponsor"],
+        "Ask which assumption would most damage the case if it failed, and who has independently tested it.",
+      governance: ["board", "sponsor"],
       signalTypes: ["controls", "hcd"]
     },
     {
-      title: "Community friction is outrunning formal escalation along one pipeline corridor",
-      area: "Community interface",
-      status: "watch",
+      title: "Best-case ranges are crowding out the outside view",
+      area: "Forecasting and benefits",
+      status: "critical",
       signal:
-        "Road access frustration, temporary traffic confusion and reinstatement concern are rising faster than formal complaint metrics suggest.",
+        "Forecast conversations focus on how the current plan can work, with limited comparison to similar past projects.",
       why:
-        "A lagging complaint view can hide how close the programme is to losing local licence to operate.",
+        "Optimism bias and uniqueness bias are strongest when teams believe their project is too special for reference evidence.",
       nextProbe:
-        "Walk the corridor, test the signage and review response times to low-level access and reinstatement concerns.",
-      governance: ["project", "board"],
-      signalTypes: ["stakeholder", "hcd"]
+        "Show the reference class spread before discussing the preferred forecast.",
+      governance: ["project", "board", "sponsor"],
+      signalTypes: ["controls"]
     },
     {
-      title: "Supply chain payment confidence drifting in specialist packages",
-      area: "Supply chain / delivery partners",
-      status: "watch",
+      title: "No one is nervous in a decision that should carry uncertainty",
+      area: "Governance culture",
+      status: "critical",
       signal:
-        "More suppliers are asking for certainty on payment timing and change decisions before committing resource.",
+        "Consensus is quick, challenge is polite and the decision record contains few alternative views.",
       why:
-        "This can harden into defensive commercial behaviour well before productivity visibly drops.",
+        "Comfort can be a warning sign when the project is complex, political or under time pressure.",
       nextProbe:
-        "Review the smallest critical suppliers first and compare promised versus actual approval and payment timing.",
-      governance: ["board", "sponsor"],
-      signalTypes: ["controls", "stakeholder", "hcd"]
-    },
-    {
-      title: "Site-level psychological safety remains lower than central optimism",
-      area: "Network integration",
-      status: "watch",
-      signal:
-        "Leadership confidence in escalation culture is firmer than the delivery teams' lived experience.",
-      why:
-        "If people stop raising weak signals early, the programme loses one of its best detection systems.",
-      nextProbe:
-        "Check whether recently escalated issues were resolved fast enough for teams to believe it is worth speaking up.",
+        "Collect anonymous concerns and compare them with what was spoken aloud in the room.",
       governance: ["project", "board"],
       signalTypes: ["hcd"]
+    },
+    {
+      title: "Risks are closing faster than evidence is improving",
+      area: "Delivery reporting and PMO",
+      status: "watch",
+      signal:
+        "Risk registers show downward movement, but issue age, forecast drift or field confidence do not move in the same direction.",
+      why:
+        "Premature risk downgrades can create false comfort and delay intervention until the issue is harder to recover.",
+      nextProbe:
+        "Sample closed risks and require evidence of the control, owner and observed effect.",
+      governance: ["project", "board"],
+      signalTypes: ["controls", "hcd"]
+    },
+    {
+      title: "External commitments are beginning to constrain delivery truth",
+      area: "Stakeholder narrative",
+      status: "watch",
+      signal:
+        "Public or sponsor-facing dates sound fixed before integration uncertainty has been properly tested.",
+      why:
+        "A polished external promise can become a behavioural constraint that discourages honest reporting.",
+      nextProbe:
+        "Ask what evidence would justify changing the public commitment before it becomes irreversible.",
+      governance: ["board", "sponsor"],
+      signalTypes: ["stakeholder", "controls"]
     }
   ],
   stakeholders: [
     {
-      group: "Client / company executive / funders",
+      group: "Sponsor / client",
       score: 78,
-      previous: 80,
-      status: "stable",
+      previous: 82,
+      status: "watch",
       issueType: "Confidence",
       narrative:
-        "Confidence remains broadly positive, but the client is beginning to look for stronger evidence that integration and commissioning risks are being actively managed rather than narrated.",
-      areas: ["Process systems", "Network integration", "Supply chain / delivery partners"],
+        "Confidence remains high, but it is beginning to depend on narrative coherence rather than visible assumption testing.",
+      areas: ["Business case and approvals", "Forecasting and benefits", "Stakeholder narrative"],
       governance: ["board", "sponsor"],
       signalTypes: ["stakeholder"]
     },
     {
-      group: "Regulators / local authorities",
-      score: 63,
-      previous: 67,
+      group: "Main board / investment committee",
+      score: 71,
+      previous: 74,
       status: "watch",
-      issueType: "Predictability",
+      issueType: "Decision quality",
       narrative:
-        "Authorities and environmental bodies remain constructive but are less tolerant of late clarifications and short-notice impacts than the programme assumes.",
-      areas: ["Treatment works", "Consents & environment", "Community interface"],
-      governance: ["board", "sponsor"],
-      signalTypes: ["stakeholder"]
+        "The board wants sharper evidence of downside ranges, independent challenge and how dissent changed the recommendation.",
+      areas: ["Business case and approvals", "Forecasting and benefits", "Governance culture"],
+      governance: ["board"],
+      signalTypes: ["stakeholder", "controls"]
     },
     {
-      group: "Community / residents / landowners / businesses",
-      score: 56,
+      group: "Delivery leaders",
+      score: 55,
       previous: 61,
       status: "critical",
-      issueType: "Disruption",
+      issueType: "Challenge safety",
       narrative:
-        "The strongest concern is no longer disruption alone; it is disruption that feels unpredictable, poorly explained and inconsistently owned.",
-      areas: ["Treatment works", "Community interface"],
+        "Delivery leaders are closer to unresolved complexity and less confident that the formal story is ready for commitment.",
+      areas: ["Governance culture", "Delivery reporting and PMO", "Forecasting and benefits"],
       governance: ["project", "board"],
-      signalTypes: ["stakeholder"]
+      signalTypes: ["hcd"]
     },
     {
-      group: "Delivery partners / alliance partners",
-      score: 69,
-      previous: 70,
+      group: "PMO and assurance",
+      score: 64,
+      previous: 62,
       status: "watch",
-      issueType: "Trust",
+      issueType: "Evidence quality",
       narrative:
-        "Intent remains positive, but repeated civils-MEICA-process ambiguity is eroding confidence that issues will be closed at the level where they arise.",
-      areas: ["Process systems", "Network integration", "Transfer tunnels"],
+        "Assurance is improving the evidence trail but still needs authority to challenge weak assumptions before papers are effectively settled.",
+      areas: ["Delivery reporting and PMO", "Business case and approvals", "AI and data assurance"],
       governance: ["project", "board"],
-      signalTypes: ["stakeholder", "hcd"]
+      signalTypes: ["controls", "hcd"]
     },
     {
-      group: "Supply chain",
-      score: 61,
+      group: "Commercial partners",
+      score: 60,
       previous: 58,
       status: "watch",
-      issueType: "Confidence",
+      issueType: "Commitment realism",
       narrative:
-        "Confidence is stabilising in the largest suppliers, but smaller specialists still need more certainty on payment timing and short-notice change handling.",
-      areas: ["Supply chain / delivery partners", "Process systems", "Transfer tunnels"],
-      governance: ["board", "sponsor"],
+        "Partners are signalling that some delivery commitments are commercially attractive but operationally fragile.",
+      areas: ["Commercial and supply chain", "Forecasting and benefits"],
+      governance: ["project", "board", "sponsor"],
       signalTypes: ["stakeholder", "hcd"]
     }
   ],
   workforce: [
     {
-      title: "Psychological safety",
-      score: 71,
-      previous: 74,
-      status: "watch",
-      detail:
-        "People still raise issues, but confidence in escalation is softening where process and commissioning problems stay unresolved for too long.",
-      areas: ["Process systems", "Network integration", "Transfer tunnels"],
-      governance: ["project"],
-      signalTypes: ["hcd"]
-    },
-    {
-      title: "Working practice sustainability",
-      score: 63,
-      previous: 66,
-      status: "watch",
-      detail:
-        "Late approvals continue to create overtime spikes and local fatigue, especially around shutdowns, tie-ins and access changes.",
-      areas: ["Treatment works", "Process systems", "Network integration"],
-      governance: ["project", "board"],
-      signalTypes: ["hcd"]
-    },
-    {
-      title: "Quality of relationships",
-      score: 67,
-      previous: 68,
-      status: "watch",
-      detail:
-        "Relationship quality remains workable, but it drops sharply where accountabilities are blurred across civils, MEICA and live-operations interfaces.",
-      areas: ["Process systems", "Network integration", "Supply chain / delivery partners"],
-      governance: ["project", "board"],
-      signalTypes: ["hcd"]
-    },
-    {
-      title: "Collaboration effectiveness",
-      score: 65,
-      previous: 69,
+      title: "Psychological safety to challenge",
+      score: 56,
+      previous: 62,
       status: "critical",
       detail:
-        "Collaboration is being tested most where meetings absorb energy without producing clear, owned decisions across civils, MEICA and operations.",
-      areas: ["Process systems", "Network integration"],
-      governance: ["project", "board"],
+        "People can challenge details, but challenge becomes harder when it tests the strategic direction or sponsor preference.",
+      areas: ["Governance culture", "Business case and approvals"],
+      governance: ["project", "board", "sponsor"],
       signalTypes: ["hcd"]
     },
     {
-      title: "Bias exposure / decision bias risk",
-      score: 62,
-      previous: 58,
+      title: "Evidence integrity",
+      score: 60,
+      previous: 63,
       status: "watch",
+      detail:
+        "The evidence base is improving in some domains but remains uneven around benefits, comparators and confidence ranges.",
+      areas: ["Business case and approvals", "Forecasting and benefits", "Delivery reporting and PMO"],
+      governance: ["project", "board"],
+      signalTypes: ["controls"]
+    },
+    {
+      title: "Groupthink exposure",
+      score: 72,
+      previous: 65,
+      status: "critical",
       inverse: true,
       detail:
-        "Optimism bias remains visible in milestone language, and confirmation bias is showing up in some governance discussions about commissioning readiness.",
-      areas: ["Process systems", "Treatment works", "Network integration"],
+        "Fast alignment, senior anchoring and politeness are increasing the risk that weak signals are edited out of the room.",
+      areas: ["Governance culture", "Stakeholder narrative"],
       governance: ["board", "sponsor"],
-      signalTypes: ["hcd"]
+      signalTypes: ["hcd", "stakeholder"]
     },
     {
-      title: "Capability confidence",
-      score: 74,
-      previous: 73,
-      status: "stable",
+      title: "Reference class confidence",
+      score: 54,
+      previous: 52,
+      status: "watch",
       detail:
-        "Technical capability remains broadly sound; confidence drops where sequencing changes faster than teams can re-plan.",
-      areas: ["Transfer tunnels", "Process systems", "Consents & environment"],
+        "Teams are starting to use outside-view evidence, but it is not yet a mandatory part of every major estimate or benefit claim.",
+      areas: ["Forecasting and benefits", "AI and data assurance"],
       governance: ["project", "board"],
-      signalTypes: ["hcd"]
+      signalTypes: ["controls"]
     },
     {
-      title: "Capacity strain",
-      score: 69,
-      previous: 64,
-      status: "critical",
-      inverse: true,
-      detail:
-        "The strain is not uniform. It is concentrated in a few interface-heavy teams carrying repeated late-decision load.",
-      areas: ["Process systems", "Network integration", "Treatment works"],
-      governance: ["project", "board"],
-      signalTypes: ["hcd"]
-    },
-    {
-      title: "Supply chain confidence",
-      score: 64,
+      title: "Decision hygiene",
+      score: 58,
       previous: 60,
       status: "watch",
       detail:
-        "Confidence is improving in the transfer-tunnel package after intervention, but the smaller specialist market remains more cautious.",
-      areas: ["Supply chain / delivery partners", "Transfer tunnels"],
-      governance: ["board", "sponsor"],
+        "Decision criteria exist, but independent pre-judgement, noise checks and assumption records are inconsistently applied.",
+      areas: ["Business case and approvals", "Governance culture", "AI and data assurance"],
+      governance: ["project", "board", "sponsor"],
+      signalTypes: ["hcd", "controls"]
+    },
+    {
+      title: "Misrepresentation pressure",
+      score: 74,
+      previous: 66,
+      status: "critical",
+      inverse: true,
+      detail:
+        "Approval pressure, reputational concern and commercial incentives are increasing the temptation to over-simplify uncertainty.",
+      areas: ["Business case and approvals", "Commercial and supply chain", "Stakeholder narrative"],
+      governance: ["project", "board", "sponsor"],
       signalTypes: ["hcd", "stakeholder"]
+    },
+    {
+      title: "Anonymous signal quality",
+      score: 67,
+      previous: 59,
+      status: "stable",
+      detail:
+        "Small, anonymous feedback loops are surfacing more useful concerns before formal governance papers are finalised.",
+      areas: ["Governance culture", "Delivery reporting and PMO"],
+      governance: ["project", "board"],
+      signalTypes: ["hcd"]
+    },
+    {
+      title: "Action follow-through",
+      score: 63,
+      previous: 65,
+      status: "watch",
+      detail:
+        "Challenge is only trusted when people can see that it changes decisions, owners or evidence requirements.",
+      areas: ["Governance culture", "Delivery reporting and PMO", "Forecasting and benefits"],
+      governance: ["project", "board"],
+      signalTypes: ["hcd", "controls"]
     }
   ],
   insights: {
     summary:
-      "Repeated language this period is shifting from pure pressure to predictability of shutdowns, clarity of commissioning sequence and whether escalation leads to action.",
+      "Repeated language this period is less about technical capability and more about whether the organisation is still allowed to be honest before commitment.",
     concerns: [
       {
-        label: "unclear sequencing",
+        label: "story ahead of evidence",
         status: "critical",
-        areas: ["Process systems", "Network integration"],
-        governance: ["project", "board"],
-        signalTypes: ["hcd", "controls"]
-      },
-      {
-        label: "fatigue after late approvals",
-        status: "watch",
-        areas: ["Treatment works", "Process systems"],
-        governance: ["project"],
-        signalTypes: ["hcd"]
-      },
-      {
-        label: "reluctance to escalate bad news",
-        status: "watch",
-        areas: ["Network integration", "Process systems"],
-        governance: ["project", "board"],
-        signalTypes: ["hcd"]
-      },
-      {
-        label: "community frustration at unpredictability",
-        status: "critical",
-        areas: ["Treatment works", "Community interface"],
-        governance: ["project", "board"],
-        signalTypes: ["stakeholder", "hcd"]
-      },
-      {
-        label: "payment certainty for specialists",
-        status: "watch",
-        areas: ["Supply chain / delivery partners"],
+        areas: ["Business case and approvals", "Stakeholder narrative"],
         governance: ["board", "sponsor"],
         signalTypes: ["stakeholder", "controls"]
+      },
+      {
+        label: "best-case planning",
+        status: "critical",
+        areas: ["Forecasting and benefits"],
+        governance: ["project", "board", "sponsor"],
+        signalTypes: ["controls"]
+      },
+      {
+        label: "quiet dissent",
+        status: "critical",
+        areas: ["Governance culture"],
+        governance: ["project", "board"],
+        signalTypes: ["hcd"]
+      },
+      {
+        label: "premature risk downgrades",
+        status: "watch",
+        areas: ["Delivery reporting and PMO"],
+        governance: ["project", "board"],
+        signalTypes: ["controls"]
+      },
+      {
+        label: "commercially polished commitments",
+        status: "watch",
+        areas: ["Commercial and supply chain"],
+        governance: ["project", "board", "sponsor"],
+        signalTypes: ["stakeholder", "hcd"]
       }
     ],
     suggestions: [
       {
-        label: "clearer milestone definitions",
+        label: "sanity-check before selling upward",
         status: "stable",
-        areas: ["Process systems", "Network integration"],
-        governance: ["project", "board"],
-        signalTypes: ["hcd", "controls"]
-      },
-      {
-        label: "named owner for interface calls",
-        status: "critical",
-        areas: ["Process systems", "Network integration"],
-        governance: ["project", "board", "sponsor"],
-        signalTypes: ["hcd", "controls"]
-      },
-      {
-        label: "weekly local area briefings",
-        status: "watch",
-        areas: ["Treatment works", "Community interface"],
-        governance: ["project", "board"],
-        signalTypes: ["stakeholder", "hcd"]
-      },
-      {
-        label: "more visible closeout of escalations",
-        status: "watch",
-        areas: ["Process systems", "Transfer tunnels", "Network integration"],
+        areas: ["Business case and approvals"],
         governance: ["project", "board"],
         signalTypes: ["hcd"]
+      },
+      {
+        label: "show the outside view first",
+        status: "critical",
+        areas: ["Forecasting and benefits"],
+        governance: ["project", "board", "sponsor"],
+        signalTypes: ["controls"]
+      },
+      {
+        label: "collect challenge before discussion",
+        status: "critical",
+        areas: ["Governance culture"],
+        governance: ["project", "board"],
+        signalTypes: ["hcd"]
+      },
+      {
+        label: "name the evidence owner",
+        status: "watch",
+        areas: ["Business case and approvals", "Delivery reporting and PMO"],
+        governance: ["project", "board"],
+        signalTypes: ["controls"]
       }
     ],
     quotes: [
       {
-        title: "Repeated interface decisions are consuming belief, not just time",
+        title: "The decision is becoming easier than the evidence",
         quote:
-          "We are not short of meetings. We are short of decisions that hold long enough for the teams to plan around them.",
-        source: "Process systems lead",
-        area: "Process systems",
+          "We can explain the case cleanly, but the harder question is whether we can still explain the uncertainty honestly.",
+        source: "Assurance reviewer",
+        area: "Business case and approvals",
         status: "critical",
         governance: ["project", "board"],
         signalTypes: ["controls", "hcd"]
       },
       {
-        title: "The community issue is predictability, not simply disruption",
+        title: "Challenge is being edited before the meeting",
         quote:
-          "People can tolerate difficult works better than they can tolerate not knowing what next week will look like.",
-        source: "Community interface manager",
-        area: "Community interface",
+          "People are not silent because they agree. They are silent because they know where the answer is supposed to land.",
+        source: "Delivery director",
+        area: "Governance culture",
         status: "critical",
         governance: ["project", "board"],
-        signalTypes: ["stakeholder", "hcd"]
+        signalTypes: ["hcd"]
       },
       {
-        title: "Transfer-tunnel intervention is helping because people can see who is in charge",
+        title: "The outside view changes the conversation",
         quote:
-          "The mood changed once the shift pattern stopped moving around and supervisors were consistently present on the hard shifts.",
-        source: "Shaft construction supervisor",
-        area: "Transfer tunnels",
+          "Once the reference class is visible, the preferred forecast has to earn its confidence instead of inheriting it.",
+        source: "PMO analytics lead",
+        area: "Forecasting and benefits",
         status: "watch",
-        governance: ["project"],
-        signalTypes: ["hcd"]
+        governance: ["project", "board"],
+        signalTypes: ["controls"]
       }
     ]
   },
   controls: [
     {
-      title: "Schedule variance",
-      value: "-2.4%",
-      previous: "-1.8%",
-      status: "watch",
-      areas: ["Treatment works", "Process systems", "Network integration"],
-      governance: ["board", "sponsor"],
-      signalTypes: ["controls"],
-      consequence:
-        "The programme-wide figure looks manageable, but the lived consequence is unstable shutdown, tie-in and access planning in a few high-friction zones."
-    },
-    {
-      title: "Cost pressure",
-      value: "+2.1%",
-      previous: "+1.6%",
-      status: "watch",
-      areas: ["Process systems", "Supply chain / delivery partners"],
-      governance: ["board", "sponsor"],
-      signalTypes: ["controls"],
-      consequence:
-        "A growing share of cost pressure is tied to late decisions, rework and mitigation that could have been avoided earlier."
-    },
-    {
-      title: "Technical query ageing > 14 days",
-      value: "27",
-      previous: "21",
+      title: "Assumptions without named evidence owner",
+      value: "14",
+      previous: "9",
       status: "critical",
-      areas: ["Process systems", "Network integration"],
+      areas: ["Business case and approvals", "Forecasting and benefits"],
       governance: ["project", "board"],
       signalTypes: ["controls"],
       consequence:
-        "Ageing technical queries are now acting as a proxy for uncertainty sitting in the field rather than being resolved where it belongs."
+        "The case can still move through governance, but accountability for the weakest assumptions is not yet clear enough."
     },
     {
-      title: "Unresolved change decisions",
-      value: "9",
-      previous: "7",
+      title: "Forecasts outside reference class P50",
+      value: "5 of 7",
+      previous: "4 of 7",
       status: "critical",
-      areas: ["Process systems", "Treatment works", "Supply chain / delivery partners"],
-      governance: ["board", "sponsor"],
-      signalTypes: ["controls"],
-      consequence:
-        "Unresolved changes are increasing second-guessing in packages that need clarity to plan labour, shutdowns, access and procurement decisions."
-    },
-    {
-      title: "Civils-MEICA interface decision ageing",
-      value: "16 days",
-      previous: "13 days",
-      status: "critical",
-      areas: ["Process systems", "Network integration"],
+      areas: ["Forecasting and benefits"],
       governance: ["project", "board", "sponsor"],
       signalTypes: ["controls"],
       consequence:
-        "This is the hard metric behind a softer problem: people do not trust that unresolved interface issues will close at the right level."
+        "The preferred plan is more optimistic than comparable history, so decision-makers need explicit justification for the difference."
     },
     {
-      title: "Major milestone readiness",
-      value: "67%",
-      previous: "64%",
+      title: "Risks downgraded without effect evidence",
+      value: "11",
+      previous: "8",
       status: "watch",
-      areas: ["Transfer tunnels", "Consents & environment", "Process systems"],
-      governance: ["board", "sponsor"],
+      areas: ["Delivery reporting and PMO"],
+      governance: ["project", "board"],
       signalTypes: ["controls"],
       consequence:
-        "Readiness is improving overall, but the remaining gap is less about paperwork than confidence that process interfaces, shutdown plans and local stakeholders are genuinely ready."
+        "Risk movement is outpacing proof that controls have changed the underlying exposure."
+    },
+    {
+      title: "Anonymous challenge participation",
+      value: "68%",
+      previous: "51%",
+      status: "stable",
+      areas: ["Governance culture", "Delivery reporting and PMO"],
+      governance: ["project", "board"],
+      signalTypes: ["hcd"],
+      consequence:
+        "More people are using the safe channel, which gives governance earlier access to concerns that may not surface in the room."
+    },
+    {
+      title: "Decision records with alternatives considered",
+      value: "42%",
+      previous: "47%",
+      status: "watch",
+      areas: ["Governance culture", "Business case and approvals"],
+      governance: ["project", "board", "sponsor"],
+      signalTypes: ["controls", "hcd"],
+      consequence:
+        "Too many decision records still show the chosen path without enough evidence of what was rejected and why."
+    },
+    {
+      title: "External commitments before assurance close",
+      value: "3",
+      previous: "1",
+      status: "critical",
+      areas: ["Stakeholder narrative"],
+      governance: ["board", "sponsor"],
+      signalTypes: ["stakeholder", "controls"],
+      consequence:
+        "Commitments made ahead of assurance can become behavioural constraints that make later truth-telling harder."
     }
   ],
   trend: {
-    periods: ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8"],
+    periods: ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8"],
     series: [
       {
-        key: "communityFriction",
-        label: "Community / environmental friction",
-        color: "#b06a1f",
-        values: [48, 50, 53, 56, 60, 64, 69, 72]
-      },
-      {
-        key: "decisionDrag",
-        label: "Decision drag",
-        color: "#2b607a",
-        values: [44, 46, 47, 51, 55, 60, 64, 68]
-      },
-      {
-        key: "workforceStability",
-        label: "Workforce stability",
-        color: "#2f6c4f",
-        values: [59, 61, 63, 65, 68, 71, 74, 76]
-      },
-      {
-        key: "confidenceToMilestone",
-        label: "Confidence to milestone",
-        color: "#3a4954",
-        values: [62, 61, 62, 63, 64, 65, 66, 69]
-      },
-      {
-        key: "psp",
-        label: "Project Success Probability",
+        key: "misrepresentationPressure",
+        label: "Misrepresentation pressure",
         color: "#8d3d32",
-        values: [61, 60, 61, 62, 63, 64, 65, 66]
+        values: [48, 52, 55, 58, 63, 67, 71, 76]
+      },
+      {
+        key: "challengeSafety",
+        label: "Challenge safety",
+        color: "#2b607a",
+        values: [68, 66, 64, 62, 60, 58, 56, 54]
+      },
+      {
+        key: "referenceClassUse",
+        label: "Reference class use",
+        color: "#2f6c4f",
+        values: [34, 37, 39, 42, 46, 50, 55, 59]
+      },
+      {
+        key: "evidenceIntegrity",
+        label: "Evidence integrity",
+        color: "#b06a1f",
+        values: [64, 65, 64, 63, 62, 61, 60, 59]
+      },
+      {
+        key: "actionReadiness",
+        label: "Action readiness",
+        color: "#3a4954",
+        values: [57, 58, 59, 60, 61, 62, 63, 65]
       }
     ]
   }
@@ -847,58 +848,58 @@ const dashboardData = {
 
 const metricDefinitions = [
   {
-    key: "hcdIndex",
-    label: "HCD Health Index",
+    key: "evidenceIntegrity",
+    label: "Evidence Integrity",
     accent: "amber",
     higherIsBetter: true,
     unit: "score",
     steadyThreshold: 0.8,
-    detail: "Composite of trust, readiness, openness, collaboration and lived delivery confidence."
+    detail: "Whether claims, assumptions and forecasts have named evidence, owners and visible limits."
   },
   {
-    key: "psp",
-    label: "Project Success Probability",
+    key: "challengeSafety",
+    label: "Challenge Safety",
     accent: "blue",
     higherIsBetter: true,
     unit: "percent",
     steadyThreshold: 0.8,
-    detail: "The best current read on whether the programme can land its outcome, not just hit a reporting narrative."
+    detail: "The extent to which people can test the preferred narrative without career, political or relational penalty."
   },
   {
-    key: "visionClarity",
-    label: "Vision Clarity / Strategy Buy-in",
+    key: "referenceClassFit",
+    label: "Reference Class Fit",
     accent: "green",
     higherIsBetter: true,
     unit: "percent",
     steadyThreshold: 0.8,
-    detail: "Whether people understand the route to delivery clearly enough to act coherently under pressure."
+    detail: "How well estimates and benefits are anchored in comparable historic evidence, not uniqueness stories."
   },
   {
-    key: "decisionLatency",
-    label: "Decision Latency",
+    key: "decisionHygiene",
+    label: "Decision Hygiene",
     accent: "ink",
-    higherIsBetter: false,
-    unit: "days",
-    steadyThreshold: 0.6,
-    detail: "Average elapsed time for issues that materially affect delivery flow, confidence or cost avoidance."
-  },
-  {
-    key: "incongruenceIndex",
-    label: "Incongruence Index",
-    accent: "red",
-    higherIsBetter: false,
+    higherIsBetter: true,
     unit: "score",
     steadyThreshold: 0.8,
-    detail: "A measure of how far controls and lived delivery reality are diverging."
+    detail: "Use of independent pre-judgement, clear criteria, noise checks and assumption records."
   },
   {
-    key: "milestoneConfidence",
-    label: "Confidence to Next Major Milestone",
+    key: "misrepresentationRisk",
+    label: "Misrepresentation Risk",
+    accent: "red",
+    higherIsBetter: false,
+    unit: "risk",
+    steadyThreshold: 0.8,
+    detail: "Exposure to distorted reporting created by incentives, pressure, weak challenge or polished advocacy."
+  },
+  {
+    key: "actionReadiness",
+    label: "Action Readiness",
     accent: "green",
     higherIsBetter: true,
     unit: "percent",
     steadyThreshold: 0.8,
-    detail: "The blended confidence that the next major gate is technically, organisationally and socially ready."
+    detail: "Whether the governance system has owners, interventions and cadence to correct the distortion."
   }
 ];
 
@@ -910,6 +911,7 @@ const state = {
 };
 
 const byId = (id) => document.getElementById(id);
+const metricByKey = Object.fromEntries(metricDefinitions.map((item) => [item.key, item]));
 
 function init() {
   byId("reportingDate").textContent = dashboardData.reportingDate;
@@ -981,36 +983,41 @@ function renderPrinciples() {
 }
 
 function renderHeroSummary() {
-  const packages = getSelectedPackages();
-  const hiddenRisks = packages.filter((item) => item.congruence === "hidden-risk");
-  const hiddenRisk = hiddenRisks[0] || packages[0];
-  const decisionDrag = [...packages].sort(
-    (left, right) => right.metrics.decisionLatency.current - left.metrics.decisionLatency.current
+  const domains = getSelectedPackages();
+  const riskDefinition = metricByKey.misrepresentationRisk;
+  const challengeDefinition = metricByKey.challengeSafety;
+  const actionDefinition = metricByKey.actionReadiness;
+  const hiddenRisks = domains.filter((item) => item.congruence === "hidden-risk");
+  const highestRisk = [...domains].sort(
+    (left, right) => right.metrics.misrepresentationRisk.current - left.metrics.misrepresentationRisk.current
+  )[0];
+  const lowestChallenge = [...domains].sort(
+    (left, right) => left.metrics.challengeSafety.current - right.metrics.challengeSafety.current
   )[0];
   const governanceGap = getLargestGovernanceGap();
-  const milestone = getAggregateMetric("milestoneConfidence");
-  const plural = hiddenRisks.length === 1 ? "area is" : "areas are";
+  const actionReadiness = getAggregateMetric("actionReadiness");
+  const plural = hiddenRisks.length === 1 ? "domain is" : "domains are";
 
   byId("heroTitle").textContent =
-    state.area === "all" ? "Lights-on view of delivery reality" : `${state.area} | integrated HCD view`;
+    state.area === "all" ? "Truth in the room, early enough to act" : `${state.area} | bias-aware view`;
   byId("heroCopy").textContent =
     state.area === "all"
-      ? `${hiddenRisks.length} ${plural} showing controls/HCD incongruence. ${decisionDrag.area} remains the main decision-latency drag at ${formatMetricValue(metricDefinitions[3], decisionDrag.metrics.decisionLatency.current)}. Confidence to the next major milestone is ${formatMetricValue(metricDefinitions[5], milestone.current)}.`
-      : `${state.area} is being read through controls, HCD and stakeholder reality together. The biggest current pressure is ${decisionDrag.metrics.decisionLatency.current} days of decision latency, with confidence to the next milestone at ${formatMetricValue(metricDefinitions[5], milestone.current)}.`;
+      ? `${hiddenRisks.length} ${plural} showing evidence/narrative incongruence. ${highestRisk.area} carries the highest misrepresentation risk at ${formatMetricValue(riskDefinition, highestRisk.metrics.misrepresentationRisk.current)}. Action readiness is ${formatMetricValue(actionDefinition, actionReadiness.current)}.`
+      : `${state.area} is being read through evidence, challenge safety and stakeholder narrative together. Misrepresentation risk is ${formatMetricValue(riskDefinition, highestRisk.metrics.misrepresentationRisk.current)} and challenge safety is ${formatMetricValue(challengeDefinition, lowestChallenge.metrics.challengeSafety.current)}.`;
 
   byId("heroReadout").innerHTML = `
     <article class="hero-readout-card">
-      <p class="micro-label">Hidden risk</p>
-      <strong>${hiddenRisk.area}</strong>
-      <p class="panel-foot">${hiddenRisk.meaning}</p>
+      <p class="micro-label">Highest distortion risk</p>
+      <strong>${highestRisk.area}</strong>
+      <p class="panel-foot">${highestRisk.meaning}</p>
     </article>
     <article class="hero-readout-card">
-      <p class="micro-label">Greatest drag</p>
-      <strong>${decisionDrag.area}</strong>
-      <p class="panel-foot">Decision latency is ${formatMetricValue(metricDefinitions[3], decisionDrag.metrics.decisionLatency.current)} and is now suppressing PSP and delivery belief.</p>
+      <p class="micro-label">Lowest challenge safety</p>
+      <strong>${lowestChallenge.area}</strong>
+      <p class="panel-foot">Challenge safety is ${formatMetricValue(challengeDefinition, lowestChallenge.metrics.challengeSafety.current)}, which means weak signals may be edited before governance hears them.</p>
     </article>
     <article class="hero-readout-card">
-      <p class="micro-label">Governance gap</p>
+      <p class="micro-label">Largest governance gap</p>
       <strong>${governanceGap.measure}</strong>
       <p class="panel-foot">${governanceGap.interpretation}</p>
     </article>
@@ -1046,7 +1053,7 @@ function renderCongruence() {
   const container = byId("congruenceRows");
 
   if (!rows.length) {
-    container.innerHTML = emptyState("No package congruence rows match the current filters.");
+    container.innerHTML = emptyState("No evidence congruence rows match the current filters.");
     return;
   }
 
@@ -1058,7 +1065,7 @@ function renderCongruence() {
         <article class="congruence-row">
           <div>
             <h4 class="congruence-title">${item.area}</h4>
-            <p class="meta-caption">${item.status === "critical" ? "Needs active intervention" : "Continue close monitoring"}</p>
+            <p class="meta-caption">${item.status === "critical" ? "Needs active challenge" : "Continue close monitoring"}</p>
           </div>
           <div>
             <span class="status-chip ${controlStatusClass(item.controlsStatus)}">${controlStatusLabel(item.controlsStatus)}</span>
@@ -1110,7 +1117,7 @@ function renderVariation() {
           </div>
           <div class="row-between">
             <span class="spread-score">Spread: ${item.spread} pts</span>
-            <span class="meta-caption">${item.status === "critical" ? "Uneven perception" : "Watch alignment"}</span>
+            <span class="meta-caption">${item.status === "critical" ? "Challenge may be unsafe" : "Watch alignment"}</span>
           </div>
         </article>
       `;
@@ -1348,7 +1355,7 @@ function renderWorkforce() {
   const container = byId("workforceGrid");
 
   if (!items.length) {
-    container.innerHTML = emptyState("No workforce HCD signals match the current filters.");
+    container.innerHTML = emptyState("No culture and challenge signals match the current filters.");
     return;
   }
 
@@ -1413,7 +1420,7 @@ function renderControls() {
   const container = byId("controlsList");
 
   if (!items.length) {
-    container.innerHTML = emptyState("No controls signals match the current filters.");
+    container.innerHTML = emptyState("No evidence signals match the current filters.");
     return;
   }
 
@@ -1515,13 +1522,16 @@ function formatMetricValue(definition, value) {
   if (definition.unit === "days") {
     return `${rounded} days`;
   }
+  if (definition.unit === "risk") {
+    return `${rounded} risk`;
+  }
   return `${rounded}`;
 }
 
 function formatMetricDelta(definition, delta) {
   const rounded = Math.round(delta);
   const prefix = rounded > 0 ? "+" : "";
-  if (definition.unit === "percent") {
+  if (definition.unit === "percent" || definition.unit === "risk") {
     return `${prefix}${rounded} pts`;
   }
   if (definition.unit === "days") {
@@ -1552,9 +1562,9 @@ function getCongruenceTone(value) {
 
 function controlStatusLabel(status) {
   const labels = {
-    green: "Green",
-    amber: "Amber",
-    red: "Red"
+    green: "Strong",
+    amber: "Partial",
+    red: "Weak"
   };
   return labels[status] || status;
 }
@@ -1569,9 +1579,9 @@ function controlStatusClass(status) {
 
 function hcdStatusLabel(status) {
   const labels = {
-    green: "Stable",
-    amber: "Under strain",
-    red: "Deteriorating"
+    green: "Safe challenge",
+    amber: "Constrained",
+    red: "Suppressed"
   };
   return labels[status] || status;
 }

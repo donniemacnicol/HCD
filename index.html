@@ -3,28 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HCD Dashboard | Major Water Project Director</title>
+  <title>Strategic Misrepresentation Dashboard | HCD Governance</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="page-shell">
     <aside class="sidebar">
       <div class="sidebar-top">
-        <p class="eyebrow">Human-Centred Delivery</p>
-        <h1>Project Director Dashboard</h1>
+        <p class="eyebrow">Human-Centred Governance</p>
+        <h1>Strategic Misrepresentation Dashboard</h1>
         <p class="sidebar-copy">
-          An integrated decision environment for a major water programme:
-          controls, HCD, stakeholder confidence, governance alignment and action ownership in one place.
+          A decision environment for detecting distorted narratives, weak challenge,
+          optimism bias and evidence gaps before they harden into approvals, forecasts or delivery commitments.
         </p>
 
         <nav class="sidebar-nav" aria-label="Dashboard sections">
-          <a href="#portfolio">Portfolio Pulse</a>
-          <a href="#congruence">Congruence</a>
+          <a href="#portfolio">Risk Pulse</a>
+          <a href="#congruence">Evidence Congruence</a>
           <a href="#interventions">Interventions</a>
           <a href="#governance">Governance</a>
-          <a href="#stakeholders">Stakeholders</a>
-          <a href="#insights">Qualitative Insight</a>
-          <a href="#controls">Controls Consequence</a>
+          <a href="#stakeholders">Stakeholder Reality</a>
+          <a href="#insights">Challenge Language</a>
+          <a href="#controls">Evidence Consequence</a>
         </nav>
       </div>
 
@@ -32,7 +32,7 @@
         <section class="director-note">
           <p class="eyebrow">Director Prompt</p>
           <p id="directorPrompt">
-            Where is pressure building fastest, who feels it first, and which action most improves confidence to the next milestone?
+            Where is the story cleaner than the evidence, who feels unable to challenge it, and what will restore truth into governance?
           </p>
         </section>
 
@@ -46,13 +46,13 @@
     <main class="main-content">
       <header class="hero">
         <div class="hero-main">
-          <p class="hero-label">Integrated programme review</p>
+          <p class="hero-label">Bias-aware governance review</p>
           <div class="hero-heading-row">
-            <h2 id="heroTitle">Lights-on view of delivery reality</h2>
+            <h2 id="heroTitle">Truth in the room, early enough to act</h2>
             <span class="reporting-date" id="reportingDate"></span>
           </div>
           <p class="hero-copy" id="heroCopy">
-            This dashboard surfaces the weak signals, perception gaps and human factors that are likely to move schedule, cost, environmental compliance, service resilience and public confidence before they become visible in lagging controls.
+            This dashboard turns strategic misrepresentation from an abstract governance risk into visible signals, questions and interventions.
           </p>
           <div class="hero-meta">
             <div class="hero-meta-card">
@@ -73,9 +73,9 @@
         <div class="hero-side">
           <div class="hero-actions">
             <label class="control">
-              <span>Area / package</span>
+              <span>Risk domain</span>
               <select id="areaFilter">
-                <option value="all">Whole programme</option>
+                <option value="all">Whole governance system</option>
               </select>
             </label>
             <label class="control">
@@ -100,9 +100,9 @@
               <span>Signal type</span>
               <select id="signalTypeFilter">
                 <option value="all">All signal types</option>
-                <option value="controls">Controls</option>
-                <option value="hcd">HCD</option>
-                <option value="stakeholder">Stakeholder / community</option>
+                <option value="controls">Evidence / controls</option>
+                <option value="hcd">Human / culture</option>
+                <option value="stakeholder">Stakeholder / narrative</option>
               </select>
             </label>
           </div>
@@ -114,13 +114,13 @@
         <div class="panel-header slim">
           <div>
             <p class="panel-label">HCD Discipline</p>
-            <h3>Little and often, visible enough to trigger action</h3>
+            <h3>Small, safe signals that make distorted stories discussable</h3>
           </div>
         </div>
         <div class="principles-strip-list" id="principlesStrip"></div>
       </section>
 
-      <section class="grid metrics-grid" id="portfolio" aria-label="Top project director metrics">
+      <section class="grid metrics-grid" id="portfolio" aria-label="Top strategic misrepresentation metrics">
         <div id="kpiGrid" class="metrics-grid-inner"></div>
       </section>
 
@@ -128,16 +128,16 @@
         <article class="panel" id="congruence">
           <div class="panel-header">
             <div>
-              <p class="panel-label">Controls vs HCD Congruence</p>
-              <h3>Where controls and human reality agree, diverge, or mislead</h3>
+              <p class="panel-label">Evidence vs Narrative Congruence</p>
+              <h3>Where the official story and human reality agree, diverge, or mislead</h3>
             </div>
-            <span class="badge">Scan for false comfort</span>
+            <span class="badge">Scan for polished fiction</span>
           </div>
           <div class="congruence-table">
             <div class="congruence-head" aria-hidden="true">
-              <span>Area</span>
-              <span>Controls</span>
-              <span>HCD</span>
+              <span>Domain</span>
+              <span>Evidence</span>
+              <span>Challenge</span>
               <span>Congruence</span>
               <span>Meaning</span>
               <span>Recommended director action</span>
@@ -150,9 +150,9 @@
           <div class="panel-header">
             <div>
               <p class="panel-label">Variation / Spread / Alignment</p>
-              <h3>Average alone is not enough</h3>
+              <h3>Average confidence can hide unsafe consensus</h3>
             </div>
-            <span class="badge muted">Look for fragmented reality</span>
+            <span class="badge muted">Look for suppressed dissent</span>
           </div>
           <div class="variance-list" id="variationList"></div>
         </article>
@@ -173,10 +173,10 @@
         <article class="panel">
           <div class="panel-header">
             <div>
-              <p class="panel-label">Project Sat Nav</p>
-              <h3>Leading indicators across the last 8 periods</h3>
+              <p class="panel-label">Bias Early Warning</p>
+              <h3>Leading indicators across the last 8 checkpoints</h3>
             </div>
-            <span class="badge muted">Leading, not lagging</span>
+            <span class="badge muted">Challenge before commitment</span>
           </div>
           <div class="trend-shell">
             <svg id="trendSvg" viewBox="0 0 760 280" role="img" aria-label="Leading indicators trend chart"></svg>
@@ -203,7 +203,7 @@
           <div class="panel-header">
             <div>
               <p class="panel-label">Weak Signals / Stones to Turn Over</p>
-              <h3>Issues to probe before they become major events</h3>
+              <h3>Questions to ask before the narrative becomes irreversible</h3>
             </div>
             <span class="badge muted">Early warning</span>
           </div>
@@ -215,8 +215,8 @@
         <article class="panel">
           <div class="panel-header">
             <div>
-              <p class="panel-label">Stakeholder and Community Confidence</p>
-              <h3>Trust, predictability and licence to operate</h3>
+              <p class="panel-label">Stakeholder and Governance Confidence</p>
+              <h3>Trust, evidence quality and licence to challenge</h3>
             </div>
           </div>
           <div id="stakeholderList" class="signal-list"></div>
@@ -225,10 +225,10 @@
         <article class="panel">
           <div class="panel-header">
             <div>
-              <p class="panel-label">Workforce / Team HCD Barometer</p>
-              <h3>Leading indicators that precede delivery pain</h3>
+              <p class="panel-label">Culture and Challenge Barometer</p>
+              <h3>Leading indicators that precede distorted reporting</h3>
             </div>
-            <span class="badge">Pre-condition to performance</span>
+            <span class="badge">Pre-condition to truth</span>
           </div>
           <div id="workforceGrid" class="barometer-grid"></div>
         </article>
@@ -239,7 +239,7 @@
           <div class="panel-header">
             <div>
               <p class="panel-label">Qualitative Insight</p>
-              <h3>What people are saying this period</h3>
+              <h3>What people are not quite saying in the meeting</h3>
             </div>
             <span class="badge muted">Sense-making</span>
           </div>
@@ -258,8 +258,8 @@
         <article class="panel" id="controls">
           <div class="panel-header">
             <div>
-              <p class="panel-label">Controls Translated into Human Consequence</p>
-              <h3>What the hard metric means on the ground</h3>
+              <p class="panel-label">Evidence Translated into Governance Consequence</p>
+              <h3>What the hard metric means for decision quality</h3>
             </div>
           </div>
           <div id="controlsList" class="controls-list"></div>
